@@ -7,6 +7,8 @@ integrated front panel, mechanically compatible with the **Lab Rax**
 Designed to print on ~250 mm beds (Bambu Lab A1, 256 × 256 mm) without
 supports.
 
+![Shelf assembly](images/assembly_upright.png)
+
 **Highlights**
 
 - Panel and shelf are generated as a single printable monolith, already
@@ -314,6 +316,15 @@ The examples show the recommended pattern for real builds: put your
 measured dimensions in named variables and **derive** the cutout
 positions from them, so a single correction shifts everything
 consistently.
+
+### Gallery
+
+| | |
+|---|---|
+| ![2U vent panel](images/vent_panel_2u.png) *2U vent panel: 2× 80 mm fans* | ![Raspberry Pi shelf](images/rpi5_shelf.png) *Raspberry Pi 5 shelf (print orientation)* |
+| ![3U tray](images/tray_3u.png) *Deep 3U tray with ribs* | ![Mini-ITX shelf](images/mini_itx_3u.png) *Mini-ITX shelf with ATX I/O window* |
+| ![HP t630 front](images/hp_t630_front.png) *HP t630 front: power, USB, LED, audio* | ![HP t630 shelf](images/hp_t630_iso.png) *HP t630 shelf (print orientation)* |
+| ![Button](images/button.png) *Generated button (button.scad)* | |
 
 ## Calibration
 
