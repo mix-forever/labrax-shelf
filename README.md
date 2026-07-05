@@ -306,11 +306,14 @@ export:
 | File | Contents |
 |---|---|
 | `blank_panel_1u.scad` | 1U blank panel — fit-test print for `hole_clearance` tuning. |
+| `keystone_panel_1u.scad` | 1U keystone patch panel: 6 snap-in ports (RJ45/USB/HDMI couplers), printed 2 mm thick so the keystone latch engages. |
+| `cable_panel_1u.scad` | 1U cable pass-through: wide chamfered slot + zip-tie anchor slots for strain relief. |
 | `vent_panel_2u.scad` | 2U vent panel: 2× 80 mm fan + hex-grid column. |
 | `rpi5_shelf_2u.scad` | 1U Raspberry Pi 5 shelf: slant walls, gussets, `rpi5` preset, vent slots. |
+| `pi_cluster_2u.scad` | 2U dual Raspberry Pi 5 cluster shelf: boards side by side, ports facing front, per-board port windows in the panel, rotated `rpi5` pattern. |
+| `ssd_shelf_2u.scad` | 2U shelf for two 2.5" drives: SFF bottom-mount M3 pattern, vent slots under the drives and in the panel. |
 | `tray_3u.scad` | Deep 3U tray: rect side walls, ribs, gussets, M3 grid, cable slot in the panel. |
 | `mini_itx_3u.scad` | 3U Mini-ITX shelf: M3 standoff pattern, ATX I/O window in the panel, ventilation. Demonstrates deriving cutout positions from a few measured variables. |
-| `hp_t630_2u.scad` | Real-world build: bare HP t630 thin-client board on a wide shelf; round power button (see `button.scad`), 4× USB, audio, LED hole; shortened panel (`top_trim`), automatic skipping of covered mounting slots. |
 
 The examples show the recommended pattern for real builds: put your
 measured dimensions in named variables and **derive** the cutout
@@ -321,9 +324,10 @@ consistently.
 
 | | |
 |---|---|
-| ![2U vent panel](images/vent_panel_2u.png) *2U vent panel: 2× 80 mm fans* | ![Raspberry Pi shelf](images/rpi5_shelf.png) *Raspberry Pi 5 shelf (print orientation)* |
+| ![Keystone patch panel](images/keystone_panel_1u.png) *1U keystone patch panel (6 ports)* | ![Cable pass-through](images/cable_panel_1u.png) *1U cable pass-through with zip-tie anchors* |
+| ![2U vent panel](images/vent_panel_2u.png) *2U vent panel: 2× 80 mm fans* | ![Pi cluster shelf](images/pi_cluster_2u.png) *Dual Raspberry Pi 5 cluster shelf* |
+| ![Raspberry Pi shelf](images/rpi5_shelf.png) *Raspberry Pi 5 shelf* | ![SSD shelf](images/ssd_shelf_2u.png) *Dual 2.5" drive shelf* |
 | ![3U tray](images/tray_3u.png) *Deep 3U tray with ribs* | ![Mini-ITX shelf](images/mini_itx_3u.png) *Mini-ITX shelf with ATX I/O window* |
-| ![HP t630 front](images/hp_t630_front.png) *HP t630 front: power, USB, LED, audio* | ![HP t630 shelf](images/hp_t630_iso.png) *HP t630 shelf (print orientation)* |
 | ![Button](images/button.png) *Generated button (button.scad)* | |
 
 ## Calibration
