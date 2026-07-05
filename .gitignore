@@ -1,0 +1,10 @@
+# render/export artifacts
+*.stl
+*.3mf
+*.png
+*.echo
+*.csg
+
+# OpenSCAD backup files
+*.scad.bak
+*-backup.scad
