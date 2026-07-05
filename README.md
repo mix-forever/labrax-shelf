@@ -341,6 +341,11 @@ compatibility:
 
 ## License & credits
 
+Licensed under **Creative Commons Attribution 4.0 International**
+(CC BY 4.0) — see [LICENSE](LICENSE). You are free to share and adapt
+this work, including commercially, as long as you give appropriate
+credit.
+
 Compatible with the Lab Rax rack system by Michael Klements
 (The DIY Life). This model is an independent parametric implementation;
 verify all dimensions against your own rack before committing to long
